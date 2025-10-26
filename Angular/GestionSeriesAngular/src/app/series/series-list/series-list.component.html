@@ -1,0 +1,55 @@
+<div class="container-fluid">
+  <div class="row">
+    <!-- Tabla de series (lado izquierdo) -->
+    <div class="col-md-8">
+      <table class="table">
+        <thead class="thead-dark">
+          <tr>
+            <th scope="col">Id</th>
+            <th scope="col">Name</th>
+            <th scope="col">Channel</th>
+            <th scope="col">Seasons</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let dato of series" 
+              (click)="onSelect(dato)" 
+              [class.table-active]="selectedSerie?.id === dato.id"
+              class="clickable-row">
+            <td class="font-weight-bold">{{ dato.id }}</td>
+            <td class="serie-name">{{ dato.name }}</td>
+            <td>{{ dato.channel }}</td>
+            <td>{{ dato.seasons }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Panel de detalles (lado derecho) -->
+    <div class="col-md-4" *ngIf="selectedSerie">
+      <div class="card serie-detail">
+        <img [src]="selectedSerie.poster" 
+             class="card-img-top serie-poster" 
+             [alt]="selectedSerie.name">
+        <div class="card-body">
+          <h5 class="card-title">{{ selectedSerie.name }}</h5>
+          <p class="card-text">{{ selectedSerie.description }}</p>
+          <a [href]="selectedSerie.webpage" 
+             class="btn btn-primary" 
+             target="_blank">
+             Ver más información
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Promedio de temporadas -->
+  <div class="row">
+    <div class="col-md-8">
+      <div class="seasons-average">
+        Seasons average: <strong>{{ totalSeasons }}</strong>
+      </div>
+    </div>
+  </div>
+</div>

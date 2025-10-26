@@ -1,0 +1,114 @@
+/* Estilos para la tabla */
+.table {
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.table thead th {
+  background-color: #343a40;
+  color: white;
+  border: none;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid #dee2e6;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.table tbody tr:nth-child(odd) {
+  background-color: white;
+}
+
+/* Filas clickeables */
+.clickable-row {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.clickable-row:hover {
+  background-color: #e9ecef !important;
+}
+
+.table-active {
+  background-color: #007bff !important;
+  color: white !important;
+}
+
+.table-active td {
+  color: white !important;
+}
+
+/* Estilos para nombres de series (links azules) */
+.serie-name {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.table-active .serie-name {
+  color: white !important;
+}
+
+/* Panel de detalles */
+.serie-detail {
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 0;
+}
+
+.serie-poster {
+  height: 300px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #343a40;
+  margin-bottom: 1rem;
+}
+
+.card-text {
+  color: #6c757d;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+  padding: 0.5rem 1.5rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.875rem;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+/* Estilo para el promedio de temporadas */
+.seasons-average {
+  background-color: #f8f9fa;
+  border-top: 2px solid #343a40;
+  padding: 15px 20px;
+  margin-top: 0;
+  font-size: 1rem;
+  color: #343a40;
+  font-weight: 400;
+}
+
+.seasons-average strong {
+  font-weight: 600;
+  color: #000;
+}
